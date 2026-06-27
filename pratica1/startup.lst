@@ -1,0 +1,115 @@
+
+bin/startup.bin:     file format binary
+
+
+Disassembly of section .data:
+
+00000000 <.data>:
+   0:	e10f0000 	mrs	r0, CPSR
+   4:	e3c0001f 	bic	r0, r0, #31
+   8:	e3800013 	orr	r0, r0, #19
+   c:	e129f000 	msr	CPSR_fc, r0
+  10:	e59fd14c 	ldr	sp, [pc, #332]	@ 0x164
+  14:	e59f014c 	ldr	r0, [pc, #332]	@ 0x168
+  18:	e3a01015 	mov	r1, #21
+  1c:	e5801000 	str	r1, [r0]
+  20:	e59f0144 	ldr	r0, [pc, #324]	@ 0x16c
+  24:	e59f1144 	ldr	r1, [pc, #324]	@ 0x170
+  28:	e5801000 	str	r1, [r0]
+  2c:	eb00002b 	bl	0xe0
+  30:	e10f1000 	mrs	r1, CPSR
+  34:	e3c11080 	bic	r1, r1, #128	@ 0x80
+  38:	e121f001 	msr	CPSR_c, r1
+  3c:	e59f0124 	ldr	r0, [pc, #292]	@ 0x168
+  40:	e5903000 	ldr	r3, [r0]
+  44:	e59f1128 	ldr	r1, [pc, #296]	@ 0x174
+  48:	e3a0261e 	mov	r2, #31457280	@ 0x1e00000
+  4c:	e5812000 	str	r2, [r1]
+  50:	e59f1120 	ldr	r1, [pc, #288]	@ 0x178
+  54:	e3a02001 	mov	r2, #1
+  58:	e1a02312 	lsl	r2, r2, r3
+  5c:	e5812000 	str	r2, [r1]
+  60:	eb000000 	bl	0x68
+  64:	eafffff4 	b	0x3c
+  68:	e3e0233f 	mvn	r2, #-67108864	@ 0xfc000000
+  6c:	e2522001 	subs	r2, r2, #1
+  70:	1afffffd 	bne	0x6c
+  74:	e12fff1e 	bx	lr
+  78:	e92d5fff 	push	{r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, sl, fp, ip, lr}
+  7c:	e14fb000 	mrs	fp, SPSR
+  80:	eb000002 	bl	0x90
+  84:	e169f00b 	msr	SPSR_fc, fp
+  88:	e8bd5fff 	pop	{r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, sl, fp, ip, lr}
+  8c:	e25ef004 	subs	pc, lr, #4
+  90:	e59f00e4 	ldr	r0, [pc, #228]	@ 0x17c
+  94:	e5901000 	ldr	r1, [r0]
+  98:	e3a02201 	mov	r2, #268435456	@ 0x10000000
+  9c:	e0013002 	and	r3, r1, r2
+  a0:	e3530000 	cmp	r3, #0
+  a4:	0a000006 	beq	0xc4
+  a8:	e59f20c8 	ldr	r2, [pc, #200]	@ 0x178
+  ac:	e3a0361e 	mov	r3, #31457280	@ 0x1e00000
+  b0:	e5823000 	str	r3, [r2]
+  b4:	e59f00c4 	ldr	r0, [pc, #196]	@ 0x180
+  b8:	e5902000 	ldr	r2, [r0]
+  bc:	e3120201 	tst	r2, #268435456	@ 0x10000000
+  c0:	1afffffb 	bne	0xb4
+  c4:	e59f00b8 	ldr	r0, [pc, #184]	@ 0x184
+  c8:	e3a01001 	mov	r1, #1
+  cc:	e5801000 	str	r1, [r0]
+  d0:	e59f00a4 	ldr	r0, [pc, #164]	@ 0x17c
+  d4:	e3a01201 	mov	r1, #268435456	@ 0x10000000
+  d8:	e5801000 	str	r1, [r0]
+  dc:	e12fff1e 	bx	lr
+  e0:	e59f00a0 	ldr	r0, [pc, #160]	@ 0x188
+  e4:	e3a01002 	mov	r1, #2
+  e8:	e5801000 	str	r1, [r0]
+  ec:	e59f0098 	ldr	r0, [pc, #152]	@ 0x18c
+  f0:	e3a0102f 	mov	r1, #47	@ 0x2f
+  f4:	e5801000 	str	r1, [r0]
+  f8:	e3a01007 	mov	r1, #7
+  fc:	e59f008c 	ldr	r0, [pc, #140]	@ 0x190
+ 100:	e5801000 	str	r1, [r0]
+ 104:	e59f0088 	ldr	r0, [pc, #136]	@ 0x194
+ 108:	e5801000 	str	r1, [r0]
+ 10c:	e59f0084 	ldr	r0, [pc, #132]	@ 0x198
+ 110:	e5801000 	str	r1, [r0]
+ 114:	e59f0080 	ldr	r0, [pc, #128]	@ 0x19c
+ 118:	e5801000 	str	r1, [r0]
+ 11c:	e59f007c 	ldr	r0, [pc, #124]	@ 0x1a0
+ 120:	e5901000 	ldr	r1, [r0]
+ 124:	e3811201 	orr	r1, r1, #268435456	@ 0x10000000
+ 128:	e3c1161e 	bic	r1, r1, #31457280	@ 0x1e00000
+ 12c:	e5801000 	str	r1, [r0]
+ 130:	e59f006c 	ldr	r0, [pc, #108]	@ 0x1a4
+ 134:	e3a01201 	mov	r1, #268435456	@ 0x10000000
+ 138:	e5801000 	str	r1, [r0]
+ 13c:	e59f0038 	ldr	r0, [pc, #56]	@ 0x17c
+ 140:	e3a01201 	mov	r1, #268435456	@ 0x10000000
+ 144:	e5801000 	str	r1, [r0]
+ 148:	e59f0058 	ldr	r0, [pc, #88]	@ 0x1a8
+ 14c:	e3a01201 	mov	r1, #268435456	@ 0x10000000
+ 150:	e5801000 	str	r1, [r0]
+ 154:	e59f0050 	ldr	r0, [pc, #80]	@ 0x1ac
+ 158:	e3a01004 	mov	r1, #4
+ 15c:	e5801000 	str	r1, [r0]
+ 160:	e12fff1e 	bx	lr
+ 164:	8001b400 	andhi	fp, r1, r0, lsl #8
+ 168:	8001b3fc 	strdhi	fp, [r1], -ip
+ 16c:	4030ce38 	eorsmi	ip, r0, r8, lsr lr
+ 170:	00000078 	andeq	r0, r0, r8, ror r0
+ 174:	4804c190 	stmdami	r4, {r4, r7, r8, lr, pc}
+ 178:	4804c194 	stmdami	r4, {r2, r4, r7, r8, lr, pc}
+ 17c:	4804c02c 	stmdami	r4, {r2, r3, r5, lr, pc}
+ 180:	4804c138 	stmdami	r4, {r3, r4, r5, r8, lr, pc}
+ 184:	48200048 	stmdami	r0!, {r3, r6}
+ 188:	44e000ac 	strbtmi	r0, [r0], #172	@ 0xac
+ 18c:	44e10878 	strbtmi	r0, [r1], #2168	@ 0x878
+ 190:	44e10854 	strbtmi	r0, [r1], #2132	@ 0x854
+ 194:	44e10858 	strbtmi	r0, [r1], #2136	@ 0x858
+ 198:	44e1085c 	strbtmi	r0, [r1], #2140	@ 0x85c
+ 19c:	44e10860 	strbtmi	r0, [r1], #2144	@ 0x860
+ 1a0:	4804c134 	stmdami	r4, {r2, r4, r5, r8, lr, pc}
+ 1a4:	4804c148 	stmdami	r4, {r3, r6, r8, lr, pc}
+ 1a8:	4804c034 	stmdami	r4, {r2, r4, r5, lr, pc}
+ 1ac:	482000e8 	stmdami	r0!, {r3, r5, r6, r7}
